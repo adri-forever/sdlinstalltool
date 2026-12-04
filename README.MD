@@ -1,3 +1,7 @@
+# REQUIREMENTS
+
+You need cmake for this to work
+
 # SOURCES
 
 ## SDL
@@ -16,7 +20,7 @@ https://github.com/harfbuzz/harfbuzz
 
 # Download
 
-Download sources and put the **SDL3*.zip** files in the main directory
+Download sources and put the **SDL3\*.zip** files in the main directory
 
 # Install
 
